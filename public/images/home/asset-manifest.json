@@ -1,0 +1,304 @@
+[
+  {
+    "file": "hero.webp",
+    "pdf": "home.pdf",
+    "box": [
+      578,
+      109,
+      1280,
+      680
+    ],
+    "size": [
+      1404,
+      1142
+    ]
+  },
+  {
+    "file": "trekking.webp",
+    "pdf": "home.pdf",
+    "box": [
+      50,
+      950,
+      300,
+      1245
+    ],
+    "size": [
+      500,
+      590
+    ]
+  },
+  {
+    "file": "travel.webp",
+    "pdf": "home.pdf",
+    "box": [
+      360,
+      950,
+      610,
+      1245
+    ],
+    "size": [
+      500,
+      590
+    ]
+  },
+  {
+    "file": "laptop.webp",
+    "pdf": "home.pdf",
+    "box": [
+      670,
+      950,
+      920,
+      1245
+    ],
+    "size": [
+      500,
+      590
+    ]
+  },
+  {
+    "file": "handbags.webp",
+    "pdf": "home.pdf",
+    "box": [
+      980,
+      950,
+      1230,
+      1245
+    ],
+    "size": [
+      500,
+      590
+    ]
+  },
+  {
+    "file": "women-backpack.webp",
+    "pdf": "home.pdf",
+    "box": [
+      53,
+      1364,
+      303,
+      1659
+    ],
+    "size": [
+      500,
+      590
+    ]
+  },
+  {
+    "file": "sling.webp",
+    "pdf": "home.pdf",
+    "box": [
+      361,
+      1364,
+      611,
+      1659
+    ],
+    "size": [
+      500,
+      590
+    ]
+  },
+  {
+    "file": "cross-body.webp",
+    "pdf": "home.pdf",
+    "box": [
+      669,
+      1364,
+      919,
+      1659
+    ],
+    "size": [
+      500,
+      590
+    ]
+  },
+  {
+    "file": "side-bag.webp",
+    "pdf": "home.pdf",
+    "box": [
+      977,
+      1364,
+      1227,
+      1659
+    ],
+    "size": [
+      500,
+      590
+    ]
+  },
+  {
+    "file": "precision.webp",
+    "pdf": "home.pdf",
+    "box": [
+      50,
+      2179,
+      410,
+      2420
+    ],
+    "size": [
+      720,
+      482
+    ]
+  },
+  {
+    "file": "materials.webp",
+    "pdf": "home.pdf",
+    "box": [
+      460,
+      2179,
+      820,
+      2420
+    ],
+    "size": [
+      720,
+      482
+    ]
+  },
+  {
+    "file": "partner.webp",
+    "pdf": "home.pdf",
+    "box": [
+      870,
+      2179,
+      1230,
+      2420
+    ],
+    "size": [
+      720,
+      482
+    ]
+  },
+  {
+    "file": "durable.webp",
+    "pdf": "home.pdf",
+    "box": [
+      80,
+      1947,
+      170,
+      2047
+    ],
+    "size": [
+      163,
+      190
+    ]
+  },
+  {
+    "file": "branding.webp",
+    "pdf": "home.pdf",
+    "box": [
+      245,
+      1947,
+      340,
+      2047
+    ],
+    "size": [
+      177,
+      173
+    ]
+  },
+  {
+    "file": "bulk.webp",
+    "pdf": "home.pdf",
+    "box": [
+      415,
+      1947,
+      520,
+      2047
+    ],
+    "size": [
+      193,
+      181
+    ]
+  },
+  {
+    "file": "pricing.webp",
+    "pdf": "home.pdf",
+    "box": [
+      590,
+      1947,
+      690,
+      2047
+    ],
+    "size": [
+      177,
+      178
+    ]
+  },
+  {
+    "file": "craft.webp",
+    "pdf": "home.pdf",
+    "box": [
+      760,
+      1947,
+      860,
+      2047
+    ],
+    "size": [
+      177,
+      189
+    ]
+  },
+  {
+    "file": "fast.webp",
+    "pdf": "home.pdf",
+    "box": [
+      930,
+      1947,
+      1030,
+      2047
+    ],
+    "size": [
+      181,
+      194
+    ]
+  },
+  {
+    "file": "delivery.webp",
+    "pdf": "home.pdf",
+    "box": [
+      1100,
+      1947,
+      1210,
+      2047
+    ],
+    "size": [
+      193,
+      143
+    ]
+  },
+  {
+    "file": "export.webp",
+    "pdf": "home.pdf",
+    "embeddedImageIndex": 24,
+    "size": [
+      736,
+      1035
+    ]
+  },
+  {
+    "file": "customization.webp",
+    "pdf": "home.pdf",
+    "embeddedImageIndex": 6,
+    "size": [
+      736,
+      736
+    ]
+  },
+  {
+    "file": "private-label.webp",
+    "pdf": "home.pdf",
+    "embeddedImageIndex": 34,
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "production.webp",
+    "pdf": "home.pdf",
+    "embeddedImageIndex": 2,
+    "size": [
+      736,
+      1104
+    ]
+  }
+]
