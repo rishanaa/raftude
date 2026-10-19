@@ -15,7 +15,7 @@ export default function Contact() {
       <li><span className="contact-symbol"><Phone aria-hidden="true" /></span><div><span>Call Our Team At :</span><a href="tel:+918848645002">8848645002, 9633798366</a></div></li>
       <li><span className="contact-symbol"><MessageCircle aria-hidden="true" /></span><div><span>WhatsApp Us At :</span><a href={whatsapp} target="_blank" rel="noopener noreferrer">8848645002, 9633798366</a></div></li>
       <li><span className="contact-symbol"><Mail aria-hidden="true" /></span><div><span>Email Us At :</span><a href="mailto:raftudemji@gmail.com">raftudemji@gmail.com</a></div></li>
-    </ul><address className="contact-address">RaftuDe Global Leather<br />Mullampara Town, Manjeri<br />Malappuram, Kerala 676121, India</address></div><ContactForm /></section>
+    </ul></div><ContactForm /></section>
     <section className="contact-location" aria-label="Raftude location"><iframe title="Raftude bag manufacturing wholesale location on Google Maps" src="https://maps.google.com/maps?q=Raftude%20bag%20manufacturing%20wholesale%2C%20Manjeri&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen /><a href={maps} target="_blank" rel="noopener noreferrer"><MapPin size={20} aria-hidden="true" />Open Raftude In Google Maps ↗</a></section>
     <section className="contact-connect"><h2>Connect With Us</h2><p>Send us a message on WhatsApp to receive detailed information<br /> and personalized assistance.</p><a href={whatsapp} target="_blank" rel="noopener noreferrer">Message Us On WhatsApp</a></section>
   </div>;

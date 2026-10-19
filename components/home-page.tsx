@@ -71,7 +71,7 @@ export default function HomePage() {
   return <div className="home">
     <section className={`home-hero hero-slide-${slide + 1}`} aria-roledescription="carousel" aria-label="Raftude bag collections">
       <div className="hero-row">
-        <div className="hero-copy" aria-live="polite" aria-atomic="true"><h2>{slides[slide].title}</h2><p>{slides[slide].text}</p><a className="enquire-button" href={slides[slide].href} target={slides[slide].href.startsWith('#') ? undefined : '_blank'} rel={slides[slide].href.startsWith('#') ? undefined : 'noopener noreferrer'}>{slides[slide].cta}</a></div>
+        <div className="hero-copy" aria-live="polite" aria-atomic="true"><h1>{slides[slide].title}</h1><p>{slides[slide].text}</p><a className="enquire-button" href={slides[slide].href} target={slides[slide].href.startsWith('#') ? undefined : '_blank'} rel={slides[slide].href.startsWith('#') ? undefined : 'noopener noreferrer'}>{slides[slide].cta}</a></div>
         <div className="hero-art"><Image unoptimized src={asset(slides[slide].image)} alt={slides[slide].alt} width={1404} height={slides[slide].imageHeight} priority sizes="(max-width: 680px) 90vw, 55vw" /></div>
       </div>
       <div className="hero-dots" aria-label="Choose promotion">{slides.map((_, index) => <button key={index} type="button" aria-label={`Show promotion ${index + 1}`} aria-pressed={slide === index} onClick={() => setSlide(index)}><span /></button>)}</div>
