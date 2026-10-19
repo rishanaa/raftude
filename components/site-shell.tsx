@@ -7,7 +7,6 @@ import { useRef, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 
 const links = [['/', 'Home'], ['/services', 'Services'], ['/about', 'About Us'], ['/contact', 'Contact Us']];
-const termsLink = 'https://wa.me/918848645002?text=' + encodeURIComponent('Hello Raftude, please share the terms and conditions for custom and wholesale bag orders.');
 
 export function Header() {
   const path = usePathname();
@@ -30,9 +29,9 @@ export function Header() {
 
 export function Footer() {
   return <footer className="site-footer"><div className="site-footer-inner">
-    <div className="footer-brand"><Link href="/" aria-label="Raftude home"><Image unoptimized src="/images/home/logo.webp" alt="Raftude Global Leather" width={90} height={96} /></Link><p>A one-stop solution for manufacturing<br className="desktop-break" /> and customizing all types of bags</p></div>
-    <nav aria-label="Shop links"><h2>Shop</h2><Link href="/services">Services</Link><Link href="/about">About Us</Link><a className="terms-link" href={termsLink} target="_blank" rel="noopener noreferrer">Terms &amp; Conditions</a></nav>
-    <nav aria-label="Support links"><h2>Support</h2><Link href="/contact">Contact Us</Link></nav>
+    <div className="footer-brand"><Link href="/" aria-label="Raftude home"><Image unoptimized src="/images/home/logo.webp" alt="Raftude Global Leather" width={90} height={96} /></Link><p>A one-stop solution for manufacturing<br className="desktop-break" /> and customizing all types of bags</p><address className="footer-contact">Raftude Bags · RaftuDe Global Leather<br />Mullampara Town, Manjeri<br />Malappuram, Kerala 676121, India<br /><a href="tel:+918848645002">+91 8848645002</a><br /><a href="mailto:raftudemji@gmail.com">raftudemji@gmail.com</a></address></div>
+    <nav aria-label="Shop links"><h2>Shop</h2><Link href="/services">Services</Link><Link href="/about">About Us</Link></nav>
+    <nav aria-label="Support links"><h2>Support</h2><Link href="/contact">Contact Us</Link><Link href="/terms-and-conditions">Terms &amp; Conditions</Link></nav>
   </div></footer>;
 }
 

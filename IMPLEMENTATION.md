@@ -17,5 +17,5 @@ Run `npm run dev` and visit http://localhost:3000.
 
 
 - Services includes three attributed Google review excerpts and the 4.9/128-review snapshot checked on 18 October 2026; these are static, not an automatically updating feed.
-- Download Brochure serves the supplied Raftude_Bags_Product_Catalog.pdf unchanged.
+- Download Brochure uses Google Drive file 1MinNwF32MJA-glzsDJJOwy028Kl8Sz7J. Replace it through Manage versions in Drive to update the brochure without redeploying.
 - The hero cycles every four seconds. Service panels reveal on hover or tap with prefilled WhatsApp enquiry links.
